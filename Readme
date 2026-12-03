@@ -1,9 +1,19 @@
 package pretty
 
-    import "github.com/kr/pretty"
+    import "github.com/trilitech/pretty"
 
     Package pretty provides pretty-printing for Go values.
 
 Documentation
 
-    http://godoc.org/github.com/kr/pretty
+    https://pkg.go.dev/github.com/trilitech/pretty
+
+Origin
+
+    This is a maintained copy of github.com/kr/pretty, by way of
+    github.com/ecadlabs/pretty. On top of kr/pretty, the ECAD Labs
+    changes add options to Formatter: OptStringer, OptTextMarshaler,
+    OptGoStringer and OptMaxDepth.
+
+    Nomadic Labs maintains this copy.
+    See License for copyright and terms (MIT).
