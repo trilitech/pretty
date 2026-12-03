@@ -1,0 +1,19 @@
+version: "2"
+
+linters:
+  settings:
+    errcheck:
+      # The printer writes through io.Writer, fmt and tabwriter on purpose
+      # without checking each call, like the fmt package does.
+      exclude-functions:
+        - fmt.Fprint
+        - fmt.Fprintf
+        - io.WriteString
+        - (io.Writer).Write
+        - (*text/tabwriter.Writer).Flush
+    govet:
+      disable:
+        # diff_test.go builds fake pointers with unsafe.Pointer(uintptr(n)).
+        - unsafeptr
+        # Suggests replacing reflect.Ptr with reflect.Pointer; kept as is.
+        - inline
