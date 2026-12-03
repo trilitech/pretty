@@ -58,7 +58,8 @@ jobs:
       - uses: actions/checkout@v6
       - uses: actions/setup-go@v6
         with:
-          go-version-file: go.mod
+          # govulncheck v1.10.0 needs Go >= 1.26; go.mod only declares 1.23.
+          go-version: stable
       - name: govulncheck
         run: go run golang.org/x/vuln/cmd/govulncheck@v1.10.0 ./...
 
