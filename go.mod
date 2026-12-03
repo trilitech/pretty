@@ -1,4 +1,4 @@
-module github.com/ecadlabs/pretty
+module github.com/trilitech/pretty
 
 go 1.23
 

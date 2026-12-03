@@ -3,7 +3,7 @@ package pretty_test
 import (
 	"fmt"
 
-	"github.com/ecadlabs/pretty"
+	"github.com/trilitech/pretty"
 )
 
 func Example() {
